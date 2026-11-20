@@ -1,0 +1,21 @@
+name: yolo11-mtl
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy=1.26.4
+  - pytorch=2.5.1
+  - torchvision=0.20.1
+  - pytorch-cuda=12.4
+  - pip
+  - pip:
+      - ultralytics==8.4.95
+      - opencv-python-headless==4.10.0.84
+      - onnx==1.22.0
+      - onnxruntime==1.23.2
+      - protobuf
+      - ml-dtypes==0.5.1
+      - coloredlogs
+      - flatbuffers

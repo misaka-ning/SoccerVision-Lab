@@ -1,0 +1,82 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "ball",
+      "points": [
+        [
+          308.0,
+          389.0
+        ],
+        [
+          390.0,
+          485.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "goalpost",
+      "points": [
+        [
+          275.90909090909093,
+          76.3636363636364
+        ],
+        [
+          309.24242424242425,
+          317.27272727272725
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "robot",
+      "points": [
+        [
+          1472.878787878788,
+          226.3636363636364
+        ],
+        [
+          1633.4848484848485,
+          402.1212121212121
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "robot",
+      "points": [
+        [
+          1621.3636363636365,
+          244.5454545454546
+        ],
+        [
+          1772.878787878788,
+          421.81818181818187
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "0714_t00236.867s.jpg",
+  "imageData": null,
+  "imageHeight": 1080,
+  "imageWidth": 1920
+}

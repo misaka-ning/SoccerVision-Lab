@@ -1,0 +1,82 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "ball",
+      "points": [
+        [
+          1227.0,
+          457.0
+        ],
+        [
+          1364.0,
+          588.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "robot",
+      "points": [
+        [
+          1176.0,
+          222.0
+        ],
+        [
+          1225.0,
+          304.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "goalpost",
+      "points": [
+        [
+          1188.030303030303,
+          117.27272727272731
+        ],
+        [
+          1206.2121212121212,
+          224.8484848484849
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "goalpost",
+      "points": [
+        [
+          1419.848484848485,
+          127.87878787878793
+        ],
+        [
+          1436.5151515151515,
+          299.0909090909091
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "0340_t00112.800s.jpg",
+  "imageData": null,
+  "imageHeight": 1080,
+  "imageWidth": 1920
+}

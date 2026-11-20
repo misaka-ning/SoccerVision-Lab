@@ -1,0 +1,74 @@
+scope: bounded geometry-repaired integration; no epoch training/evaluation
+native_setup:
+  model: /home/misaka/workspace/experiments/E05_yolo26n/runs/20261023T023231Z_s42_90bcea/init.pt
+  data: /home/misaka/workspace/experiments/E09_foreground_reliability_kd/dataset.train-only.yaml
+  task: detect
+  mode: train
+  project: /home/misaka/workspace/experiments/E09_foreground_reliability_kd/runs/geometry_retest_20261027T093447Z
+  name: train
+  exist_ok: false
+  epochs: 20
+  patience: 100
+  imgsz: 640
+  batch: 8
+  device: '0'
+  workers: 0
+  cache: false
+  amp: true
+  seed: 42
+  deterministic: true
+  optimizer: AdamW
+  lr0: 0.001
+  lrf: 1.0
+  weight_decay: 0.0005
+  warmup_epochs: 0.0
+  cos_lr: false
+  hsv_h: 0.015
+  hsv_s: 0.7
+  hsv_v: 0.4
+  degrees: 0.0
+  translate: 0.1
+  scale: 0.5
+  flipud: 0.0
+  fliplr: 0.5
+  mosaic: 1.0
+  close_mosaic: 0
+  mixup: 0.0
+  val: false
+  plots: false
+  save: false
+  save_period: 10
+  pretrained: true
+  freeze: null
+  nms: true
+  conf: 0.001
+  iou: 0.7
+  max_det: 300
+  rect: false
+  single_cls: false
+  fraction: 1.0
+  warmup_bias_lr: 0.0
+  cutmix: 0.0
+  copy_paste: 0.0
+  multi_scale: 0.0
+  compile: false
+  channels_last: false
+  distill_model: /home/misaka/workspace/models_list/E01_baseline.pt
+  dis: 6.0
+  nbs: 64
+control:
+  successful_updates_per_variant: 10
+  max_microbatches_per_variant: 160
+  accumulate: 8
+  micro_loss_divide_by_accumulate: false
+  lr_schedule: fixed lr0; no warmup/scheduler/criterion epoch update in controlled
+    loop
+  ema: update only after successful scaler step; differs from native attempted-step
+    EMA
+  same_augmentation_rng: live native loaders, isolate diagnostic RNG effects and verify
+    per-micro tensor SHA
+  local_patches:
+  - trainer.check_amp local real Train FP32/AMP check
+  - data.utils.check_font no download
+  formal_training_started: false
+  val_test_metrics_run: false

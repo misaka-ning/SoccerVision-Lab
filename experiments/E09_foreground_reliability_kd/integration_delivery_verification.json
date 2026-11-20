@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-10-27T08:26:42.931419+00:00",
+  "scope": "Delivery integrity and machine-readable missing-data invariants, no model execution",
+  "required_outputs_present": true,
+  "artifact_hashes_checked": 18,
+  "scripts_AST_checked": 7,
+  "successful_optimizer_updates": {
+    "A2": 0,
+    "A3": 0,
+    "A4": 0
+  },
+  "readiness": "NOT READY",
+  "protection_ok": true,
+  "training_missing_statistics_preserved_as_null": true,
+  "integration_results_sha256": "daedc00568f61cd51506c473c35d9350e5f2fb56cb9cc7b2792f22e453335dcc"
+}

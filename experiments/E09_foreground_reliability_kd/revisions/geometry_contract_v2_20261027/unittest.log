@@ -1,0 +1,79 @@
+test_clipping_boundary_and_removing_degenerate_boxes (test_functional.AugmentedGroundTruth) ... ok
+test_current_nonsquare_batch_coordinates_not_original_labels (test_functional.AugmentedGroundTruth) ... ok
+test_invalid_gt_metadata_is_rejected (test_functional.AugmentedGroundTruth) ... ok
+test_mixed_and_entire_empty_batch (test_functional.AugmentedGroundTruth) ... ok
+test_a2_a3_a4_match_hand_calculated_equations (test_functional.FeatureLoss) ... ok
+test_a3_a4_equal_effective_mass_but_different_gradients (test_functional.FeatureLoss) ... ok
+test_all_teacher_quantities_detached_while_student_and_projector_receive_gradients (test_functional.FeatureLoss) ... ok
+test_cpu_autocast_bfloat16_preserves_fp32_loss_and_gradients (test_functional.FeatureLoss) ... ok
+test_cuda_autocast_fp16_gradscaler_synthetic_optimizer_step (test_functional.FeatureLoss) ... ok
+test_delta_is_native_epsilon_divided_by_channel_count_and_rho_has_no_delta (test_functional.FeatureLoss) ... ok
+test_finite_inputs_that_overflow_fp32_arithmetic_are_rejected (test_functional.FeatureLoss) ... ok
+test_fp16_input_square_is_accumulated_in_fp32_without_overflow (test_functional.FeatureLoss) ... ok
+test_full_mask_a2_matches_actual_native_loss_sl2 (test_functional.FeatureLoss) ... ok
+test_no_gt_or_zero_score_returns_graph_connected_zero (test_functional.FeatureLoss) ... ok
+test_nonfinite_or_out_of_range_values_and_bad_shapes_rejected (test_functional.FeatureLoss) ... ok
+test_quality_uniform_scaling_is_not_cancelled_by_normalization (test_functional.FeatureLoss) ... ok
+test_reduction_is_per_level_over_entire_batch (test_functional.FeatureLoss) ... ok
+test_empty_gt_and_zero_area_teacher_box_have_zero_quality (test_functional.ForegroundGeometry) ... ok
+test_exact_grid_boundary_does_not_support_touching_cell (test_functional.ForegroundGeometry) ... ok
+test_geometry_weights_detach_both_gt_and_teacher (test_functional.ForegroundGeometry) ... ok
+test_independent_oracle_multibatch_multibox_nonsquare_grid (test_functional.ForegroundGeometry) ... ok
+test_invalid_geometry_fails_loudly (test_functional.ForegroundGeometry) ... ok
+test_overlapping_gt_uses_max_coverage_not_sum_or_union (test_functional.ForegroundGeometry) ... ok
+test_positive_subcell_target_survives_on_all_intersecting_cells (test_functional.ForegroundGeometry) ... ok
+test_remote_gt_cannot_certify_unsupported_position (test_functional.ForegroundGeometry) ... ok
+test_classification_averages_logits_before_sigmoid (test_functional.TeacherOutputs) ... ok
+test_invalid_teacher_outputs_and_head_contract_are_rejected (test_functional.TeacherOutputs) ... ok
+test_regression_decode_matches_native_head_and_independent_grid_oracle (test_functional.TeacherOutputs) ... ok
+test_saturated_fp16_logits_are_averaged_in_fp32 (test_functional.TeacherOutputs) ... ok
+test_archived_P5_position386_matches_raw_oracle_without_repair (test_geometry_contract.ArchivedTrainFailure) ... ok
+test_archived_full_dense_geometry_matches_independent_loop_on_all_levels (test_geometry_contract.ArchivedTrainFailure) ... ok
+test_archived_pixel_GT_comes_from_saved_augmented_batch (test_geometry_contract.ArchivedTrainFailure) ... ok
+test_both_reversed_axes_do_not_produce_positive_area_quality (test_geometry_contract.FiniteTeacherGeometry) ... ok
+test_cuda_fp16_invalid_geometry_and_quality_weighted_backward (test_geometry_contract.FiniteTeacherGeometry) ... ok
+test_empty_gt_with_reversed_predictions_returns_graph_connected_zero (test_geometry_contract.FiniteTeacherGeometry) ... ok
+test_finite_reversed_decode_preserves_original_coordinates (test_geometry_contract.FiniteTeacherGeometry) ... ok
+test_geometry_counters_distinguish_unsupported_supported_and_zero_area (test_geometry_contract.FiniteTeacherGeometry) ... ok
+test_invalid_q_zeroing_preserves_A3_A4_mass_and_exact_scalar_control (test_geometry_contract.FiniteTeacherGeometry) ... ok
+test_mask_only_path_and_A2_work_without_quality (test_geometry_contract.FiniteTeacherGeometry) ... ok
+test_negative_individual_distance_with_positive_width_remains_valid (test_geometry_contract.FiniteTeacherGeometry) ... ok
+test_nonfinite_boxes_still_fail_inside_or_outside_support (test_geometry_contract.FiniteTeacherGeometry) ... ok
+test_overlap_uses_max_support_and_validity_does_not_remove_objects (test_geometry_contract.FiniteTeacherGeometry) ... ok
+test_reversed_outside_gt_support_cannot_change_loss_or_gradients (test_geometry_contract.FiniteTeacherGeometry) ... ok
+test_reversed_supported_prediction_has_zero_quality_but_retains_M_and_Z (test_geometry_contract.FiniteTeacherGeometry) ... ok
+test_stride_flatten_count_and_level_plane_mismatches_still_fail (test_geometry_contract.FiniteTeacherGeometry) ... ok
+test_zero_area_prediction_stays_zero_quality_without_changing_support (test_geometry_contract.FiniteTeacherGeometry) ... ok
+test_actual_ultralytics_flip_letterbox_format_produces_gt_used_by_loss (test_model.Contract) ... ok
+test_amp_scaled_gradient_overflow_skips_then_recovers (test_model.Contract) ... ok
+test_audited_library_contract_matches (test_model.Contract) ... ok
+test_invalid_variant_rejected (test_model.Contract) ... ok
+test_A2_default_does_not_decode_or_request_quality (test_model.RealModelIntegration) ... ok
+test_A2_opt_in_quality_diagnostics_do_not_change_losses (test_model.RealModelIntegration) ... ok
+test_all_invalid_teacher_geometry_preserves_positive_GT_supervision (test_model.RealModelIntegration) ... ok
+test_all_variants_preserve_gt_loss_and_batch_scale_and_backward (test_model.RealModelIntegration) ... ok
+test_cuda_amp_real_yolo_backward (test_model.RealModelIntegration) ... ok
+test_dynamic_rectangular_grid_does_not_use_hardcoded_640 (test_model.RealModelIntegration) ... ok
+test_ema_teacher_free_validation_and_pickle_keep_variant (test_model.RealModelIntegration) ... ok
+test_entire_empty_batch_keeps_detection_negative_supervision (test_model.RealModelIntegration) ... ok
+test_finalize_removes_training_modules_without_changing_student (test_model.RealModelIntegration) ... ok
+test_native_projectors_features_and_teacher_freezing_are_preserved (test_model.RealModelIntegration) ... ok
+test_native_strip_optimizer_recognizes_frkd_subclass (test_model.RealModelIntegration) ... Optimizer stripped from /home/misaka/workspace/experiments/E09_foreground_reliability_kd/integration_runtime/tmp/tmp96d05k6l/wrapped.pt, saved as /home/misaka/workspace/experiments/E09_foreground_reliability_kd/integration_runtime/tmp/tmp96d05k6l/student.pt, 5.4MB
+ok
+test_nonfinite_input_fails_before_model_forward (test_model.RealModelIntegration) ... ok
+test_constructor_keeps_variant_outside_native_config (test_trainer.TrainerHandoff) ... ok
+test_invalid_variant_fails_before_native_constructor (test_trainer.TrainerHandoff) ... ok
+test_new_run_check_resume_preserves_native_false_state (test_trainer.TrainerHandoff) ... ok
+test_plain_checkpoint_uses_native_student_factory (test_trainer.TrainerHandoff) ... ok
+test_plain_in_memory_student_is_not_reloaded (test_trainer.TrainerHandoff) ... ok
+test_resume_rejected_before_dataset_or_run_initialization (test_trainer.TrainerHandoff) ... ok
+test_unsupported_modes_fail_closed (test_trainer.TrainerHandoff) ... ok
+test_wrap_happens_after_native_attributes_and_imgsz_alignment (test_trainer.TrainerHandoff) ... WARNING ⚠️ imgsz=[65] must be multiple of max stride 32, updating to [96]
+ok
+test_wrapped_checkpoint_never_reaches_native_rebuilder (test_trainer.TrainerHandoff) ... ok
+test_wrapped_in_memory_student_is_rejected (test_trainer.TrainerHandoff) ... ok
+
+----------------------------------------------------------------------
+Ran 72 tests in 55.328s
+
+OK

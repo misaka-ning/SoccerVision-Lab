@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "protected_sha_files": 56903,
+  "data_files_before": 38723,
+  "data_files_after": 38723,
+  "content_modified": 0,
+  "content_missing": 0,
+  "data_added": 0,
+  "data_missing": 0,
+  "data_modified": 0,
+  "subset_failures": 0,
+  "e09_caches": [
+    "integration_data/labels/train.cache"
+  ],
+  "output": "/home/misaka/workspace/experiments/E09_foreground_reliability_kd/integration_guard_after.json"
+}

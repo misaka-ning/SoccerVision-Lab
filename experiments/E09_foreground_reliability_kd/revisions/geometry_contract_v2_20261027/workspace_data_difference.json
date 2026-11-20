@@ -1,0 +1,43 @@
+{
+  "created_utc": "2026-10-27T10:03:25.324337+00:00",
+  "overall_original_data_protection_ok": false,
+  "training_v1_Train64_history_and_external_content_hashes_ok": true,
+  "file": "/home/misaka/workspace/datasets/v3/data.yaml",
+  "before_size_mtime_ns": [
+    138,
+    1793091938709578767
+  ],
+  "after_size_mtime_ns": [
+    127,
+    1793093683198663947
+  ],
+  "current_sha256": "35ddfd123244ff7981e971f69927f9f13276da4f27bfbc40574e3b045acf4292",
+  "current_content": "path: /home/misaka/workspace/datasets/v3\ntrain: train/images\nval: valid/images\nnc: 3\nnames:\n  0: ball\n  1: goalpost\n  2: robot\n",
+  "other_thread_read_reference": {
+    "thread_title": "制定 E03 TensorRT 性能剖析计划",
+    "thread_id": "01a15d73-d580-7c50-b2d3-c05473a1cfb3",
+    "turn_id": "01a17caf-e1f4-7542-834d-6f575c3b0645",
+    "command_item_id": "exec-1f04e82d-fc42-4780-ab63-f953a997275e",
+    "scope": "A separate read-only V3 review captured the old YAML and recommended correcting its stale path; it explicitly reported no modifications. This is context, not proof of who wrote the later edit.",
+    "reference_yaml": "path: /home/misaka/workspace/datasets/beijing-25_16\ntrain: train/images\nval: valid/images\nnc: 3\nnames:\n  0: ball\n  1: goalpost\n  2: robot\n",
+    "reference_yaml_size": 138,
+    "reference_is_pre_snapshot_content_hash": false
+  },
+  "semantic_difference": [
+    "--- other_thread_read_reference",
+    "+++ current_v3_yaml",
+    "@@ -1,4 +1,4 @@",
+    "-path: /home/misaka/workspace/datasets/beijing-25_16",
+    "+path: /home/misaka/workspace/datasets/v3",
+    " train: train/images",
+    " val: valid/images",
+    " nc: 3"
+  ],
+  "writer_identified": false,
+  "attribution": "Unattributed concurrent change; do not claim it was made by the other thread or the human.",
+  "changed_yaml_used_for_E09": false,
+  "E09_data_yaml": "dataset.train-only.yaml -> integration_data Train64 copies only",
+  "original_v1_and_other_dataset_stat_changes": [],
+  "changed_v3_file_restored_or_modified_by_this_task": false,
+  "policy": "Keep raw protection ok=false. Confirm concurrent change before formal whole-workspace freeze; never exclude it silently or revert another actor change."
+}

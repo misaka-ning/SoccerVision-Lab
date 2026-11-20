@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/misaka/workspace/experiments/E09_foreground_reliability_kd/revisions/geometry_contract_v2_20261027/audit_geometry_locations.py", line 256, in <module>
+    main()
+  File "/home/misaka/workspace/experiments/E09_foreground_reliability_kd/revisions/geometry_contract_v2_20261027/audit_geometry_locations.py", line 252, in main
+    audit(args.source_run,args.output)
+  File "/home/misaka/workspace/experiments/E09_foreground_reliability_kd/revisions/geometry_contract_v2_20261027/audit_geometry_locations.py", line 65, in audit
+    raise FileExistsError("Use a new output path; never overwrite an audit")
+FileExistsError: Use a new output path; never overwrite an audit

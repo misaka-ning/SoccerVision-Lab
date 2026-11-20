@@ -1,0 +1,47 @@
+{
+  "scope": "local native-style detection-result AMP check; no GT matching or evaluation",
+  "images": [
+    "integration_data/images/train/video_4bec9c343db72928_frame_00020993_right.png",
+    "integration_data/images/train/video_4bec9c343db72928_frame_00018008_left.png"
+  ],
+  "input_shape": [
+    2,
+    3,
+    640,
+    640
+  ],
+  "atol": 0.5,
+  "rtol": 1e-05,
+  "confidence": 0.25,
+  "nms_iou": 0.7,
+  "components": {
+    "student": {
+      "passed": true,
+      "fp32_counts": [
+        0,
+        0
+      ],
+      "amp_counts": [
+        0,
+        0
+      ],
+      "raw_coordinate_max_abs": 7.68133544921875,
+      "detection_max_abs": null
+    },
+    "teacher": {
+      "passed": true,
+      "fp32_counts": [
+        1,
+        1
+      ],
+      "amp_counts": [
+        1,
+        1
+      ],
+      "raw_coordinate_max_abs": 4.260986328125,
+      "detection_max_abs": 0.01849365234375
+    }
+  },
+  "passed": true,
+  "model_state_unchanged": true
+}

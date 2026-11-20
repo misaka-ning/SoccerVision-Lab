@@ -1,0 +1,8 @@
+# v2 足球数据集，图片和标注存放于 fielddata 目录。
+path: /home/misaka/workspace/datasets/v2/fielddata
+train: images/train
+val: images/val
+test: images/test
+nc: 1
+names:
+  0: football

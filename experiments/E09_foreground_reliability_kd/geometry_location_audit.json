@@ -1,0 +1,412 @@
+{
+  "status": "failed",
+  "scope": "teacher-only geometry-location audit; no optimization or metrics",
+  "source_run": "runs/geometry_retest_20261027T093447Z",
+  "source_result_sha256": "50857685b99a52f72b472698913995787c11d622bba42504122b77c932c43f3d",
+  "source_batches_sha256": "67b8ff6ee8c4e79ab2665f4a9f2c6dc828a58355c3d1f58df1c2ae2b262fa8b3",
+  "manifest_sha256": "920244d68ee55cc29fa0c0d3a50cff08ae8363525347441089a3a59e68a31d88",
+  "initialization": {
+    "student": "8b13735f184324eed2a37471433962ac7d58346cca195f9ed83cb178d14da621",
+    "projector": "0f9b1bf03dca558866f960eaa72f1ddf48c9a28dc6b474d4ef238b773baf0af3",
+    "teacher": "ed42ae6808c7468d255ea8352474c2cfa2125dfbf92c780cc9715c023c7146f6"
+  },
+  "setup_amp_preflight": {
+    "scope": "local native-style detection-result AMP check; no GT matching or evaluation",
+    "images": [
+      "integration_data/images/train/video_4bec9c343db72928_frame_00020993_right.png",
+      "integration_data/images/train/video_4bec9c343db72928_frame_00018008_left.png"
+    ],
+    "input_shape": [
+      2,
+      3,
+      640,
+      640
+    ],
+    "atol": 0.5,
+    "rtol": 1e-05,
+    "confidence": 0.25,
+    "nms_iou": 0.7,
+    "components": {
+      "student": {
+        "passed": true,
+        "fp32_counts": [
+          0,
+          0
+        ],
+        "amp_counts": [
+          0,
+          0
+        ],
+        "raw_coordinate_max_abs": 7.68133544921875,
+        "detection_max_abs": null
+      },
+      "teacher": {
+        "passed": true,
+        "fp32_counts": [
+          1,
+          1
+        ],
+        "amp_counts": [
+          1,
+          1
+        ],
+        "raw_coordinate_max_abs": 4.260986328125,
+        "detection_max_abs": 0.01849365234375
+      }
+    },
+    "passed": true,
+    "model_state_unchanged": true
+  },
+  "matched_input_micros": 8,
+  "teacher_only_forward_calls": 5,
+  "training_loss_calls": 0,
+  "backward_calls": 0,
+  "optimizer_step_calls": 0,
+  "formal_training_started": false,
+  "val_test_metrics_run": false,
+  "locations": [
+    {
+      "micro": 0,
+      "image_index": 6,
+      "batch_image_path": "integration_data/images/train/video_4bec9c343db72928_frame_00010762_right.png",
+      "level": 5,
+      "position": 386,
+      "grid_row": 19,
+      "grid_col": 6,
+      "stride": 32.0,
+      "anchor_pixels": [
+        208.0,
+        624.0
+      ],
+      "regression_branch": "one2many",
+      "classification": "dual raw-logit mean then sigmoid",
+      "raw_ltrb": [
+        -0.2744140625,
+        0.2705078125,
+        0.12890625,
+        2.77734375
+      ],
+      "unmodified_pixel_xyxy": [
+        216.78125,
+        615.34375,
+        212.125,
+        712.875
+      ],
+      "classification_response_a": 3.7255404095049016e-08,
+      "GT_support_M": 0.0,
+      "quality_q": 0.0,
+      "Ma": 0.0,
+      "supporting_augmented_GT": []
+    },
+    {
+      "micro": 2,
+      "image_index": 2,
+      "batch_image_path": "integration_data/images/train/video_4bec9c343db72928_frame_00001997_left.png",
+      "level": 5,
+      "position": 358,
+      "grid_row": 17,
+      "grid_col": 18,
+      "stride": 32.0,
+      "anchor_pixels": [
+        592.0,
+        560.0
+      ],
+      "regression_branch": "one2many",
+      "classification": "dual raw-logit mean then sigmoid",
+      "raw_ltrb": [
+        -0.3447265625,
+        0.4140625,
+        0.109375,
+        2.337890625
+      ],
+      "unmodified_pixel_xyxy": [
+        603.03125,
+        546.75,
+        595.5,
+        634.8125
+      ],
+      "classification_response_a": 9.11337494358122e-08,
+      "GT_support_M": 0.0,
+      "quality_q": 0.0,
+      "Ma": 0.0,
+      "supporting_augmented_GT": []
+    },
+    {
+      "micro": 4,
+      "image_index": 0,
+      "batch_image_path": "integration_data/images/train/video_4bec9c343db72928_frame_00020993_right.png",
+      "level": 3,
+      "position": 5234,
+      "grid_row": 65,
+      "grid_col": 34,
+      "stride": 8.0,
+      "anchor_pixels": [
+        276.0,
+        524.0
+      ],
+      "regression_branch": "one2many",
+      "classification": "dual raw-logit mean then sigmoid",
+      "raw_ltrb": [
+        0.08984375,
+        0.76611328125,
+        -0.091796875,
+        0.6630859375
+      ],
+      "unmodified_pixel_xyxy": [
+        275.28125,
+        517.87109375,
+        275.265625,
+        529.3046875
+      ],
+      "classification_response_a": 2.637042086917063e-07,
+      "GT_support_M": 0.0,
+      "quality_q": 0.0,
+      "Ma": 0.0,
+      "supporting_augmented_GT": []
+    },
+    {
+      "micro": 5,
+      "image_index": 3,
+      "batch_image_path": "integration_data/images/train/video_4bec9c343db72928_frame_00012540_right.png",
+      "level": 5,
+      "position": 274,
+      "grid_row": 13,
+      "grid_col": 14,
+      "stride": 32.0,
+      "anchor_pixels": [
+        464.0,
+        432.0
+      ],
+      "regression_branch": "one2many",
+      "classification": "dual raw-logit mean then sigmoid",
+      "raw_ltrb": [
+        -0.0400390625,
+        0.314453125,
+        -0.0712890625,
+        3.53515625
+      ],
+      "unmodified_pixel_xyxy": [
+        465.28125,
+        421.9375,
+        461.71875,
+        545.125
+      ],
+      "classification_response_a": 2.4579935598012526e-07,
+      "GT_support_M": 0.0,
+      "quality_q": 0.0,
+      "Ma": 0.0,
+      "supporting_augmented_GT": []
+    },
+    {
+      "micro": 5,
+      "image_index": 7,
+      "batch_image_path": "integration_data/images/train/video_4bec9c343db72928_frame_00001969_left.png",
+      "level": 5,
+      "position": 31,
+      "grid_row": 1,
+      "grid_col": 11,
+      "stride": 32.0,
+      "anchor_pixels": [
+        368.0,
+        48.0
+      ],
+      "regression_branch": "one2many",
+      "classification": "dual raw-logit mean then sigmoid",
+      "raw_ltrb": [
+        -0.333984375,
+        0.4111328125,
+        0.2021484375,
+        2.537109375
+      ],
+      "unmodified_pixel_xyxy": [
+        378.6875,
+        34.84375,
+        374.46875,
+        129.1875
+      ],
+      "classification_response_a": 9.43946645293181e-08,
+      "GT_support_M": 0.0,
+      "quality_q": 0.0,
+      "Ma": 0.0,
+      "supporting_augmented_GT": []
+    },
+    {
+      "micro": 7,
+      "image_index": 5,
+      "batch_image_path": "integration_data/images/train/video_4bec9c343db72928_frame_00021137_right.png",
+      "level": 5,
+      "position": 251,
+      "grid_row": 12,
+      "grid_col": 11,
+      "stride": 32.0,
+      "anchor_pixels": [
+        368.0,
+        400.0
+      ],
+      "regression_branch": "one2many",
+      "classification": "dual raw-logit mean then sigmoid",
+      "raw_ltrb": [
+        -0.111328125,
+        0.95556640625,
+        0.10546875,
+        2.90625
+      ],
+      "unmodified_pixel_xyxy": [
+        371.5625,
+        369.421875,
+        371.375,
+        493.0
+      ],
+      "classification_response_a": 3.2818516615407134e-07,
+      "GT_support_M": 0.0,
+      "quality_q": 0.0,
+      "Ma": 0.0,
+      "supporting_augmented_GT": []
+    }
+  ],
+  "batch_summaries": [
+    {
+      "micro": 0,
+      "raw_batch_sha256": "d4ad1362af16761ac4a19d712949b9007075e318e45eae4d6dc654b16454f154",
+      "normalized_batch_sha256": "64e300a7aac649c046b054aa5beb46fafa45117a88a7a65fbacf7c0a63f609f8",
+      "levels": [
+        {
+          "level": 3,
+          "invalid_positions": 0,
+          "invalid_supported_positions": 0,
+          "invalid_supported_Ma_mass": 0.0,
+          "recorded_counts_and_quality_mass_match": true
+        },
+        {
+          "level": 4,
+          "invalid_positions": 0,
+          "invalid_supported_positions": 0,
+          "invalid_supported_Ma_mass": 0.0,
+          "recorded_counts_and_quality_mass_match": true
+        },
+        {
+          "level": 5,
+          "invalid_positions": 1,
+          "invalid_supported_positions": 0,
+          "invalid_supported_Ma_mass": 0.0,
+          "recorded_counts_and_quality_mass_match": true
+        }
+      ]
+    },
+    {
+      "micro": 2,
+      "raw_batch_sha256": "6c22540866d8a0e3bfb4b62b243dc00b17209f5eb0c9a0d0572f08cf3cf8e2ad",
+      "normalized_batch_sha256": "a0c760203272ae5d18b664a24b41b107ebe5d52709d1a8c1282fe03659cd60fc",
+      "levels": [
+        {
+          "level": 3,
+          "invalid_positions": 0,
+          "invalid_supported_positions": 0,
+          "invalid_supported_Ma_mass": 0.0,
+          "recorded_counts_and_quality_mass_match": true
+        },
+        {
+          "level": 4,
+          "invalid_positions": 0,
+          "invalid_supported_positions": 0,
+          "invalid_supported_Ma_mass": 0.0,
+          "recorded_counts_and_quality_mass_match": true
+        },
+        {
+          "level": 5,
+          "invalid_positions": 1,
+          "invalid_supported_positions": 0,
+          "invalid_supported_Ma_mass": 0.0,
+          "recorded_counts_and_quality_mass_match": true
+        }
+      ]
+    },
+    {
+      "micro": 4,
+      "raw_batch_sha256": "1420b9ad6412ebd199247db613bf5de8c1d25fe7d59d791ece750d9fa9620d3c",
+      "normalized_batch_sha256": "c1625e4143cabb4187b331f250d4287fa1b8f85e64c3859e0c1c173662e0edef",
+      "levels": [
+        {
+          "level": 3,
+          "invalid_positions": 1,
+          "invalid_supported_positions": 0,
+          "invalid_supported_Ma_mass": 0.0,
+          "recorded_counts_and_quality_mass_match": true
+        },
+        {
+          "level": 4,
+          "invalid_positions": 0,
+          "invalid_supported_positions": 0,
+          "invalid_supported_Ma_mass": 0.0,
+          "recorded_counts_and_quality_mass_match": true
+        },
+        {
+          "level": 5,
+          "invalid_positions": 0,
+          "invalid_supported_positions": 0,
+          "invalid_supported_Ma_mass": 0.0,
+          "recorded_counts_and_quality_mass_match": true
+        }
+      ]
+    },
+    {
+      "micro": 5,
+      "raw_batch_sha256": "a265e04d4ddc6ed327d46e8147261a9c9b5c14bb62f57fc5ca61b216192bd6cd",
+      "normalized_batch_sha256": "b58cc436625d278bbe1cdcd43dd18af175d59fa578f41623576439b05fcde4c3",
+      "levels": [
+        {
+          "level": 3,
+          "invalid_positions": 0,
+          "invalid_supported_positions": 0,
+          "invalid_supported_Ma_mass": 0.0,
+          "recorded_counts_and_quality_mass_match": true
+        },
+        {
+          "level": 4,
+          "invalid_positions": 0,
+          "invalid_supported_positions": 0,
+          "invalid_supported_Ma_mass": 0.0,
+          "recorded_counts_and_quality_mass_match": true
+        },
+        {
+          "level": 5,
+          "invalid_positions": 2,
+          "invalid_supported_positions": 0,
+          "invalid_supported_Ma_mass": 0.0,
+          "recorded_counts_and_quality_mass_match": true
+        }
+      ]
+    },
+    {
+      "micro": 7,
+      "raw_batch_sha256": "73c14f04cfd3493d3c88c1b9d51ecafa7967dd49ecb8073711940102b3ee57ea",
+      "normalized_batch_sha256": "f02e30397232c7ea1b97ae15dcc0c28233e573bdad5c80f1bf9c97beb77a6289",
+      "levels": [
+        {
+          "level": 3,
+          "invalid_positions": 0,
+          "invalid_supported_positions": 0,
+          "invalid_supported_Ma_mass": 0.0,
+          "recorded_counts_and_quality_mass_match": true
+        },
+        {
+          "level": 4,
+          "invalid_positions": 0,
+          "invalid_supported_positions": 0,
+          "invalid_supported_Ma_mass": 0.0,
+          "recorded_counts_and_quality_mass_match": true
+        },
+        {
+          "level": 5,
+          "invalid_positions": 1,
+          "invalid_supported_positions": 0,
+          "invalid_supported_Ma_mass": 0.0,
+          "recorded_counts_and_quality_mass_match": true
+        }
+      ]
+    }
+  ],
+  "source_script_sha256": "1e48a472909e8c0559f073ba9fe14bace1b60991a5ac0a3ac8e080b77842dd62",
+  "authorship": "Review subagent authored code; explicit --run executes it; independent checks use completed A3 records",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/misaka/workspace/experiments/E09_foreground_reliability_kd/revisions/geometry_contract_v2_20261027/audit_geometry_locations.py\", line 132, in audit\n    raw = next(iterator)\nStopIteration\n"
+}

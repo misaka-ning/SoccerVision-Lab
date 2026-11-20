@@ -1,0 +1,8 @@
+# E09 integration: exclusively v1 Train copies.
+# val is a Train-only setup placeholder; never run validation metrics.
+path: /home/misaka/workspace/experiments/E09_foreground_reliability_kd/integration_data
+train: images/train
+val: images/train
+nc: 1
+names:
+  0: football

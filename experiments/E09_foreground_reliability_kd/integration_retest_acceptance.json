@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "run": "runs/geometry_retest_20261027T093447Z",
+  "successful_updates": {
+    "A2": 10,
+    "A3": 10,
+    "A4": 10
+  },
+  "unit_tests": 72,
+  "location_audit_inputs_matched": 128,
+  "original_history_results_not_rewritten": true,
+  "formal_resume_supported": false,
+  "formal_accuracy_evaluated": false,
+  "readiness": "CONDITIONALLY READY",
+  "source_sha256": {
+    "frkd/functional.py": "62ff5ad571e9b3b01dceeb21b000a8dfe786e92eb637bdcb89452c939202274f",
+    "frkd/model.py": "bc0c30344cf7259a6f5a4e3fa71395ecd7ede9bb890089cef03bac41736972d1",
+    "integration_run.py": "212865fbfe380f9e3b898cfd4251e41e82393276893d914bcc1ade296384a13c",
+    "integration_diagnostics.py": "10e6fd8b4ac8632948177e4997d0bd06129da7cefa9f8af5b979c1a1771eff33"
+  },
+  "protection_evidence": "revisions/geometry_contract_v2_20261027/protection_after_final.json",
+  "overall_workspace_protection_ok": false,
+  "E09_training_inputs_history_and_external_content_hashes_ok": true,
+  "workspace_data_difference": "revisions/geometry_contract_v2_20261027/workspace_data_difference.json",
+  "change_manifest": "revisions/geometry_contract_v2_20261027/change_manifest_final.json",
+  "unresolved_concurrent_difference": "datasets/v3/data.yaml path changed; not used by E09; writer unidentified"
+}

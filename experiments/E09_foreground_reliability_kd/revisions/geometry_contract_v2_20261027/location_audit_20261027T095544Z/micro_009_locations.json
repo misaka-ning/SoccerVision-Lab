@@ -1,0 +1,63 @@
+{
+  "micro": 9,
+  "raw_batch_sha256": "24c9635f3fb54f88bf96c4ac9a366df4e4af8d55d50f2fb1fdbd71f534fca590",
+  "normalized_batch_sha256": "0509e88f83bd61209a08514c38ffe9c2454098753e530328b00cc192cd34dddd",
+  "levels": [
+    {
+      "level": 3,
+      "invalid_positions": 0,
+      "invalid_supported_positions": 0,
+      "invalid_supported_Ma_mass": 0.0,
+      "recorded_counts_and_quality_mass_match": true
+    },
+    {
+      "level": 4,
+      "invalid_positions": 0,
+      "invalid_supported_positions": 0,
+      "invalid_supported_Ma_mass": 0.0,
+      "recorded_counts_and_quality_mass_match": true
+    },
+    {
+      "level": 5,
+      "invalid_positions": 1,
+      "invalid_supported_positions": 0,
+      "invalid_supported_Ma_mass": 0.0,
+      "recorded_counts_and_quality_mass_match": true
+    }
+  ],
+  "locations": [
+    {
+      "micro": 9,
+      "image_index": 6,
+      "batch_image_path": "integration_data/images/train/video_4bec9c343db72928_frame_00012540_right.png",
+      "level": 5,
+      "position": 311,
+      "grid_row": 15,
+      "grid_col": 11,
+      "stride": 32.0,
+      "anchor_pixels": [
+        368.0,
+        496.0
+      ],
+      "regression_branch": "one2many",
+      "classification": "dual raw-logit mean then sigmoid",
+      "raw_ltrb": [
+        -0.0869140625,
+        0.599609375,
+        -0.1748046875,
+        3.146484375
+      ],
+      "unmodified_pixel_xyxy": [
+        370.78125,
+        476.8125,
+        362.40625,
+        596.6875
+      ],
+      "classification_response_a": 2.1106622227762273e-07,
+      "GT_support_M": 0.0,
+      "quality_q": 0.0,
+      "Ma": 0.0,
+      "supporting_augmented_GT": []
+    }
+  ]
+}

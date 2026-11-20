@@ -1,0 +1,3 @@
+# Local training lock and regenerated dataset cache.
+/.integration.lock
+/integration_data/labels/*.cache

@@ -1,0 +1,73 @@
+{
+  "weights": "/home/misaka/workspace/models_list/yolo_inference/runs/yolo_total100/yolo11_multitask.pt",
+  "weights_sha256": "0617805260543295e497f4647352cdaf789646cb6e89a14d96ef317b50e14bae",
+  "torch_version": "2.4.1+cu121",
+  "ultralytics_version": "8.4.63",
+  "device": "cpu",
+  "strict_state_dict_load": true,
+  "detection_names": [
+    "ball",
+    "robot",
+    "goalpost"
+  ],
+  "segmentation": [
+    "background",
+    "white_line"
+  ],
+  "smoke_checks": [
+    {
+      "input_shape": [
+        1,
+        3,
+        384,
+        384
+      ],
+      "detection_shape": [
+        1,
+        7,
+        3024
+      ],
+      "segmentation_shape": [
+        1,
+        1,
+        384,
+        384
+      ],
+      "finite": true,
+      "elapsed_seconds": 0.025119297206401825
+    },
+    {
+      "input_shape": [
+        1,
+        3,
+        384,
+        512
+      ],
+      "detection_shape": [
+        1,
+        7,
+        4032
+      ],
+      "segmentation_shape": [
+        1,
+        1,
+        384,
+        512
+      ],
+      "finite": true,
+      "elapsed_seconds": 0.022880100179463625
+    }
+  ],
+  "dataset_paths": {
+    "v1": {
+      "path": "datasets/v1",
+      "available": false
+    },
+    "v2": {
+      "path": "datasets/v2",
+      "available": false
+    }
+  },
+  "status": "blocked_missing_datasets",
+  "note": "Synthetic zero-input compatibility checks only; no dataset evaluation performed."
+}

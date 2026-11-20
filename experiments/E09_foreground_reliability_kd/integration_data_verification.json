@@ -1,0 +1,35 @@
+{
+  "kind": "independent post-materialization integrity verification",
+  "manifest_sha256": "920244d68ee55cc29fa0c0d3a50cff08ae8363525347441089a3a59e68a31d88",
+  "dataset_yaml_sha256": "c9ad70b1f188603a3435ea5edfc880061fc682a697815f620b2ec7c00bd2ea17",
+  "verified_file_pairs": 128,
+  "failures": [],
+  "all_entries_train": true,
+  "unique_filenames": 64,
+  "unique_source_frame_units": 64,
+  "counts": {
+    "images": 64,
+    "positive_images": 48,
+    "negative_images": 16,
+    "boxes": 50,
+    "multi_box_images": 2,
+    "eyes": {
+      "left": 32,
+      "right": 32
+    },
+    "image_level_flags": {
+      "Small": 18,
+      "Occluded": 16,
+      "Blurred": 18,
+      "No Ball": 16
+    },
+    "per_box_d640_bins": {
+      "<16": 12,
+      "[16,32)": 9,
+      "[32,96)": 29
+    },
+    "source_frame_units": 64
+  },
+  "d640_bin_missing_means_zero": true,
+  "no_original_Val_Test_media_or_labels_read": true
+}

@@ -1,0 +1,181 @@
+{
+  "purpose": "Read-only project checkpoint compatibility on synthetic images, not detection accuracy",
+  "device": "cpu",
+  "batch_shape": [
+    2,
+    3,
+    640,
+    640
+  ],
+  "source_paths": {
+    "teacher": "/home/misaka/workspace/models_list/E01_baseline.pt",
+    "student": "/home/misaka/workspace/experiments/E05_yolo26n/runs/20261023T023231Z_s42_90bcea/init.pt"
+  },
+  "source_sha256": {
+    "teacher": "285c198aff043fe7e7486515dbdc1a2cc02db5daf9a0f55f8ce3c6cabf2743ac",
+    "student": "c3da7bd3f2ef6107640c36e8fb34dcef304b195f3115b958612cef711e062710"
+  },
+  "formal_training_started": false,
+  "optimizer_steps": 0,
+  "source_weights_unchanged": true,
+  "variants": {
+    "A2": {
+      "finite_forward_backward": true,
+      "kd_log": 5.418968200683594,
+      "teacher_state_unchanged": true,
+      "diagnostics": [
+        {
+          "level": 3,
+          "stride": 8.0,
+          "Z": 9.045368187798886e-08,
+          "Q": 5.68778224518951e-09,
+          "quality_mass": 5.68778224518951e-09,
+          "rho": 0.06288060545921326,
+          "delta": 7.81249977904741e-12,
+          "effective_mass_a3": 0.0628751739859581,
+          "effective_mass_a4": 0.0628751739859581,
+          "effective_mass": 0.9999135732650757,
+          "mask_mass": 10.239980697631836,
+          "positive_positions": 16.0,
+          "loss": 0.4602825939655304
+        },
+        {
+          "level": 4,
+          "stride": 16.0,
+          "Z": 1.780484026880913e-08,
+          "Q": 3.978415374916722e-09,
+          "quality_mass": 3.978415374916722e-09,
+          "rho": 0.22344572842121124,
+          "delta": 3.906249889523705e-12,
+          "effective_mass_a3": 0.22339670360088348,
+          "effective_mass_a4": 0.22339670360088348,
+          "effective_mass": 0.9997806549072266,
+          "mask_mass": 2.559995174407959,
+          "positive_positions": 4.0,
+          "loss": 0.17109505832195282
+        },
+        {
+          "level": 5,
+          "stride": 32.0,
+          "Z": 1.1319819748223381e-07,
+          "Q": 3.723607644445792e-09,
+          "quality_mass": 3.723607644445792e-09,
+          "rho": 0.03289458528161049,
+          "delta": 1.9531249447618526e-12,
+          "effective_mass_a3": 0.032894015312194824,
+          "effective_mass_a4": 0.03289401903748512,
+          "effective_mass": 0.9999827146530151,
+          "mask_mass": 0.6399987936019897,
+          "positive_positions": 4.0,
+          "loss": 0.2717837393283844
+        }
+      ]
+    },
+    "A3": {
+      "finite_forward_backward": true,
+      "kd_log": 0.45756322145462036,
+      "teacher_state_unchanged": true,
+      "diagnostics": [
+        {
+          "level": 3,
+          "stride": 8.0,
+          "Z": 9.045368187798886e-08,
+          "Q": 5.68778224518951e-09,
+          "quality_mass": 5.68778224518951e-09,
+          "rho": 0.06288060545921326,
+          "delta": 7.81249977904741e-12,
+          "effective_mass_a3": 0.0628751739859581,
+          "effective_mass_a4": 0.0628751739859581,
+          "effective_mass": 0.0628751739859581,
+          "mask_mass": 10.239980697631836,
+          "positive_positions": 16.0,
+          "loss": 0.029218917712569237
+        },
+        {
+          "level": 4,
+          "stride": 16.0,
+          "Z": 1.780484026880913e-08,
+          "Q": 3.978415374916722e-09,
+          "quality_mass": 3.978415374916722e-09,
+          "rho": 0.22344572842121124,
+          "delta": 3.906249889523705e-12,
+          "effective_mass_a3": 0.22339670360088348,
+          "effective_mass_a4": 0.22339670360088348,
+          "effective_mass": 0.22339670360088348,
+          "mask_mass": 2.559995174407959,
+          "positive_positions": 4.0,
+          "loss": 0.03803751990199089
+        },
+        {
+          "level": 5,
+          "stride": 32.0,
+          "Z": 1.1319819748223381e-07,
+          "Q": 3.723607644445792e-09,
+          "quality_mass": 3.723607644445792e-09,
+          "rho": 0.03289458528161049,
+          "delta": 1.9531249447618526e-12,
+          "effective_mass_a3": 0.032894015312194824,
+          "effective_mass_a4": 0.03289401903748512,
+          "effective_mass": 0.032894015312194824,
+          "mask_mass": 0.6399987936019897,
+          "positive_positions": 4.0,
+          "loss": 0.009004103019833565
+        }
+      ]
+    },
+    "A4": {
+      "finite_forward_backward": true,
+      "kd_log": 0.45668113231658936,
+      "teacher_state_unchanged": true,
+      "diagnostics": [
+        {
+          "level": 3,
+          "stride": 8.0,
+          "Z": 9.045368187798886e-08,
+          "Q": 5.68778224518951e-09,
+          "quality_mass": 5.68778224518951e-09,
+          "rho": 0.06288060545921326,
+          "delta": 7.81249977904741e-12,
+          "effective_mass_a3": 0.0628751739859581,
+          "effective_mass_a4": 0.0628751739859581,
+          "effective_mass": 0.0628751739859581,
+          "mask_mass": 10.239980697631836,
+          "positive_positions": 16.0,
+          "loss": 0.02894284762442112
+        },
+        {
+          "level": 4,
+          "stride": 16.0,
+          "Z": 1.780484026880913e-08,
+          "Q": 3.978415374916722e-09,
+          "quality_mass": 3.978415374916722e-09,
+          "rho": 0.22344572842121124,
+          "delta": 3.906249889523705e-12,
+          "effective_mass_a3": 0.22339670360088348,
+          "effective_mass_a4": 0.22339670360088348,
+          "effective_mass": 0.22339670360088348,
+          "mask_mass": 2.559995174407959,
+          "positive_positions": 4.0,
+          "loss": 0.03823046013712883
+        },
+        {
+          "level": 5,
+          "stride": 32.0,
+          "Z": 1.1319819748223381e-07,
+          "Q": 3.723607644445792e-09,
+          "quality_mass": 3.723607644445792e-09,
+          "rho": 0.03289458528161049,
+          "delta": 1.9531249447618526e-12,
+          "effective_mass_a3": 0.032894015312194824,
+          "effective_mass_a4": 0.03289401903748512,
+          "effective_mass": 0.032894015312194824,
+          "mask_mass": 0.6399987936019897,
+          "positive_positions": 4.0,
+          "loss": 0.008940213359892368
+        }
+      ]
+    }
+  },
+  "effective_mass_max_abs_error": 3.725290298461914e-09,
+  "selected_effective_mass_a3_a4_max_abs_error": 0.0
+}

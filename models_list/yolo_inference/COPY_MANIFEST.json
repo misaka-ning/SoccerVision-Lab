@@ -1,0 +1,352 @@
+[
+  {
+    "path": "K230/yolo11_multitask_512x384_uint8_nchw.kmodel",
+    "bytes": 3176120,
+    "sha256": "d2a92203de7313577d56bcfa1cb5c66e6b77238e3e1bb8f68ff2fd7131da049c"
+  },
+  {
+    "path": "environment.yml",
+    "bytes": 394,
+    "sha256": "292b025f5d83864bc44f056815d24c088bd1631a46326abfed1f2ae242ca1724"
+  },
+  {
+    "path": "runs/full_eval_512x384/scripts/canmv_batch16.py",
+    "bytes": 1110,
+    "sha256": "1431ce9bd8dffd3ab22ce23970077ae35ec0775e1cd1b1460bc2bd1c4757f0c3"
+  },
+  {
+    "path": "runs/full_eval_512x384/scripts/canmv_stream.py",
+    "bytes": 1704,
+    "sha256": "4d01919ddff88bad629c42bda88f403b1eac4a237db667cce2c536cf36680e22"
+  },
+  {
+    "path": "runs/full_eval_512x384/scripts/compare_full.py",
+    "bytes": 5196,
+    "sha256": "d922c5b5b28e127ba08f1d99f1ddb21c1ab6fff2c908cbb4840abb40678ad064"
+  },
+  {
+    "path": "runs/full_eval_512x384/scripts/pc_eval.py",
+    "bytes": 1479,
+    "sha256": "b9fa54f73c645f20f6c10f15816374cbcccf777272785585efcc0a7587330079"
+  },
+  {
+    "path": "runs/full_eval_512x384/scripts/prepare.py",
+    "bytes": 1314,
+    "sha256": "8db364a96ff4746c24429970f88e43252f63f50218ae232e992da49ec210476b"
+  },
+  {
+    "path": "runs/full_eval_512x384/scripts/recover_stream.py",
+    "bytes": 795,
+    "sha256": "f0607e6dcc53c61746509b94d3d71ec801d59455e34d514fcc707732175446f6"
+  },
+  {
+    "path": "runs/full_eval_512x384/scripts/run_complete_eval_512.py",
+    "bytes": 893,
+    "sha256": "2396366b61a8f2dc763e4afaed3e91ba1869ee84dd5dde526735ab0c772db022"
+  },
+  {
+    "path": "runs/full_eval_512x384/scripts/run_full_eval_512.py",
+    "bytes": 6310,
+    "sha256": "34019d6605e4e71ebc79b0fb3e8c1e2905df419b6cc09956bba69c4d896df7f0"
+  },
+  {
+    "path": "runs/full_eval_512x384/scripts/run_single_eval_512_backup.py",
+    "bytes": 5228,
+    "sha256": "f5d54d4d48ef96064c07a82b22f0031176079fe9dea5328fba5d9f672cfc0216"
+  },
+  {
+    "path": "runs/full_eval_512x384/scripts/stream_attempt.py",
+    "bytes": 3592,
+    "sha256": "b1793fed82cf4a6dafe29c5b29054279281bf31f221c6f658a3d5e6b65f94dc8"
+  },
+  {
+    "path": "runs/k230_512x384_eval/logs/board_PipeLine.py",
+    "bytes": 6493,
+    "sha256": "5c99d08b0891a323e342c91d0bb5a79311523d8ceae21850ece3e252961c6bbc"
+  },
+  {
+    "path": "runs/k230_512x384_eval/scripts/build_hardware_report.py",
+    "bytes": 9458,
+    "sha256": "f479e0560e79ad394350a3877a2473e7e509f59c54c3aa5a43973f828bd82908"
+  },
+  {
+    "path": "runs/k230_512x384_eval/scripts/canmv_ai2d_input.py",
+    "bytes": 936,
+    "sha256": "8e22fcebd5e7dc53f3ccddc0b39db05003e5d15dcbcecae4a7df9a0569614934"
+  },
+  {
+    "path": "runs/k230_512x384_eval/scripts/canmv_camera_benchmark_512x384.py",
+    "bytes": 3722,
+    "sha256": "58fd597ccfdd894ec1a71285ef756781a7b4fd078f822d46d8db0531e5c493d4"
+  },
+  {
+    "path": "runs/k230_512x384_eval/scripts/canmv_exact_input.py",
+    "bytes": 1357,
+    "sha256": "572a5c193deb961be673af7c1d1525383ccc928f5f382d7bb75778ab22d5f169"
+  },
+  {
+    "path": "runs/k230_512x384_eval/scripts/evaluate_hardware.py",
+    "bytes": 4166,
+    "sha256": "b297290ca95f338156a38db85f0e148e3a9e1e947916a399a38533e6a5be7269"
+  },
+  {
+    "path": "runs/k230_512x384_eval/scripts/evaluate_pc_simulator.py",
+    "bytes": 4837,
+    "sha256": "ddef91c06ab004ee069e2c8a1b0eab8cf4c99c1b5fb7e3784db9ec1524926380"
+  },
+  {
+    "path": "runs/k230_512x384_eval/scripts/run_camera_ai2d.py",
+    "bytes": 1812,
+    "sha256": "d05a5e467d6d30b15493a9372c0457db57c3095be6293e8c2e9da65fd6eb8b87"
+  },
+  {
+    "path": "runs/k230_512x384_eval/scripts/run_hardware.py",
+    "bytes": 2680,
+    "sha256": "d941ea3f760c16dc3015d6f256090c2d029229417bc2e73096b8ae7325d5d0cd"
+  },
+  {
+    "path": "runs/optimized/yolo11_multitask_384x288.kmodel",
+    "bytes": 3079792,
+    "sha256": "df5b0b1de07ce79f0de4aed89d643f236a64dbeeb50fd0989bf653d8a7205196"
+  },
+  {
+    "path": "runs/optimized/yolo11_multitask_384x288.onnx",
+    "bytes": 10450311,
+    "sha256": "3055a4b26b828bd9f20ec79b248bd5dbcd5e3b4977b8f6508d09b1c5c0df98e0"
+  },
+  {
+    "path": "runs/optimized/yolo11_multitask_384x288_uint8.kmodel",
+    "bytes": 3067768,
+    "sha256": "a77d6406631b6c727315f393ed602f8fc63cffad7b029518d17454451c2e9878"
+  },
+  {
+    "path": "runs/optimized/yolo11_multitask_384x288_uint8_nchw.kmodel",
+    "bytes": 3067160,
+    "sha256": "591092f2a4a7a783dd4eb4cd982ec3ba80173f5edf6b9d0b9d96022f70ffff94"
+  },
+  {
+    "path": "runs/optimized/yolo11_multitask_512x384.kmodel",
+    "bytes": 3188440,
+    "sha256": "b7b6f82b3c424237a416f2b395262e5081588ae7a2dadf84b1b75b1df4fe9d9f"
+  },
+  {
+    "path": "runs/optimized/yolo11_multitask_512x384.onnx",
+    "bytes": 10457566,
+    "sha256": "b39abda660e59c477b713c7ec3c28b2bd09a296dadb5a60d44e656a857f6ca2a"
+  },
+  {
+    "path": "runs/optimized/yolo11_multitask_512x384.onnx.sha256",
+    "bytes": 96,
+    "sha256": "2e01861b850d8611cea3e1e2ddbbd17b0c15aaa2f81f3c99d2c9fd1736896901"
+  },
+  {
+    "path": "runs/optimized/yolo11_multitask_512x384_uint8_nchw.kmodel",
+    "bytes": 3176120,
+    "sha256": "d2a92203de7313577d56bcfa1cb5c66e6b77238e3e1bb8f68ff2fd7131da049c"
+  },
+  {
+    "path": "runs/optimized/yolo11_multitask_512x384_uint8_nchw.kmodel.sha256",
+    "bytes": 109,
+    "sha256": "e1808598fbb2662481b3063d6ed0e9b0e6ebb02ae751e98f4327f06023aa5c3c"
+  },
+  {
+    "path": "runs/pc_resolution_control/evaluate.py",
+    "bytes": 6272,
+    "sha256": "4237ea11251ea5ef14dc60cd7f5a98a1df9adb7b920a0b134744b1a673a3d729"
+  },
+  {
+    "path": "runs/pc_resolution_control/export_control.py",
+    "bytes": 803,
+    "sha256": "515ad832c239cccbbb2a0ce5920f48dc42ef681f360e86a8d7f126d890ea2c6c"
+  },
+  {
+    "path": "runs/pc_resolution_control/report.py",
+    "bytes": 8949,
+    "sha256": "27db819f703482622bf9160c7bb3d7acb5a8752bdb4f1113bfda3781269a63bd"
+  },
+  {
+    "path": "runs/pc_resolution_control/yolo_384x384.onnx",
+    "bytes": 10453420,
+    "sha256": "39d06efde48ba66c9bf87b0a115c2e8498bec32bde8377cdc6e0e8fa050984cf"
+  },
+  {
+    "path": "runs/pc_resolution_control/yolo_384x384.onnx.data",
+    "bytes": 10420224,
+    "sha256": "ee33303c452772ebf47c1babf0d8807f825118fa0032ed43454beac98e4a221e"
+  },
+  {
+    "path": "runs/pc_resolution_control/yolo_512x384_verified.onnx",
+    "bytes": 10457567,
+    "sha256": "d454c1fcf79c549cd975609f11032beac2f0ca10b851d974a88284dc34f80493"
+  },
+  {
+    "path": "runs/pc_resolution_control/yolo_512x384_verified.onnx.data",
+    "bytes": 10420224,
+    "sha256": "5270ed4f14aa015455f5e5872477a33ff539c8ea781e457bac4c55ee18019597"
+  },
+  {
+    "path": "runs/remote_mount_test/canmv_batch_infer.py",
+    "bytes": 4421,
+    "sha256": "ee0eb74368dbf5ae9eb8f1c3f6f45799a4789b8548aa866b06505945fbdfda0c"
+  },
+  {
+    "path": "runs/smoke_multitask.pt",
+    "bytes": 10622460,
+    "sha256": "2796b5a83e3b5d5eeb2d9762f1f4fcc0b5868375b6c374cc65fc62c2bbce3732"
+  },
+  {
+    "path": "runs/yolo11_multitask_trained.kmodel",
+    "bytes": 3228416,
+    "sha256": "ddef4a088c6cf866e5e88434342e3095347fac8c17be0845f2abd26d19854065"
+  },
+  {
+    "path": "runs/yolo11_multitask_trained.onnx",
+    "bytes": 10461714,
+    "sha256": "6ed7b1a8924c7ddac233dcbc4552c10b4aa354c5b46ee3082cab350ffec20e8b"
+  },
+  {
+    "path": "runs/yolo11n_multitask.onnx",
+    "bytes": 10459702,
+    "sha256": "9e8b57418876422ef741c66fd1986b6f52e8b84df3ad0cfbd7464bfa8bed465f"
+  },
+  {
+    "path": "runs/yolo_total100/yolo11_multitask.pt",
+    "bytes": 10630215,
+    "sha256": "0617805260543295e497f4647352cdaf789646cb6e89a14d96ef317b50e14bae"
+  },
+  {
+    "path": "yolo/augmentations_rect.py",
+    "bytes": 16726,
+    "sha256": "180d743e347a74755b32bd728fb88197696525cf626bf3b00d70db880ebc7486"
+  },
+  {
+    "path": "yolo/canmv_batch_infer.py",
+    "bytes": 4742,
+    "sha256": "e011eb98679400ed0f3caf1bac6f94c6f69884b777b1251cfce4e497ce75778e"
+  },
+  {
+    "path": "yolo/canmv_benchmark.py",
+    "bytes": 4585,
+    "sha256": "1803cdfb65e14e6e0a89768407bc8b27e1b0230ef3295d6a18e022a438d32928"
+  },
+  {
+    "path": "yolo/canmv_benchmark_fast.py",
+    "bytes": 1545,
+    "sha256": "d8794f4c2f8e72894ea3b1c95fbb613b68ec38573d68af1c3ed48f6b7deb49ca"
+  },
+  {
+    "path": "yolo/canmv_benchmark_uint8.py",
+    "bytes": 1972,
+    "sha256": "1d95dae239975866b2d553dae80531f5f774de92e936866a6ed345828e190e43"
+  },
+  {
+    "path": "yolo/canmv_camera_benchmark.py",
+    "bytes": 2703,
+    "sha256": "c3a174bd6f7b0925609251c3159f5e8e8d421db5732cdcb3cacf00b1269e62a5"
+  },
+  {
+    "path": "yolo/canmv_infer_optimized.py",
+    "bytes": 3711,
+    "sha256": "1a8ea88b7ee1b28b6f9e7b134611b7eae247accfd29e335515f607db212464e5"
+  },
+  {
+    "path": "yolo/canmv_offline_infer.py",
+    "bytes": 7790,
+    "sha256": "7422658a92ad222918a4fd823db8f14d33457a6e7b8105adcf817d60f0952c09"
+  },
+  {
+    "path": "yolo/compare_original_optimized.py",
+    "bytes": 5364,
+    "sha256": "149fe069001cad4ce8d20134f1044c748c98d54fa05b32537757081fada6d2e6"
+  },
+  {
+    "path": "yolo/compare_pc_k230.py",
+    "bytes": 8316,
+    "sha256": "715728e8b515982958e1e361458a91b7862ab01351c88bb2d335b1d9ed6b683b"
+  },
+  {
+    "path": "yolo/compile_k230.py",
+    "bytes": 4284,
+    "sha256": "caea71fb12fa9c6741c784547531feffad5241d9cba37d9339a8f428bb04bdf2"
+  },
+  {
+    "path": "yolo/eval_monitor.py",
+    "bytes": 11680,
+    "sha256": "7c25da54bf7f436793ac7d1df05976e50558209c268d7e23ea646fa79e9f76d5"
+  },
+  {
+    "path": "yolo/evaluate_selected.py",
+    "bytes": 10205,
+    "sha256": "c52b1488656df75763abb60dfb9f706e2e6d78a9f99e0bc2d31a808383979f68"
+  },
+  {
+    "path": "yolo/export_multitask.py",
+    "bytes": 3001,
+    "sha256": "42f72bcce253ee1655bbd3b88c0e44ecdcdd21629b98b5dc3fe5e8f857fc33ba"
+  },
+  {
+    "path": "yolo/launch_eval_monitor.sh",
+    "bytes": 506,
+    "sha256": "6ef6bac67463e43709705c08a41c0e69e16991d37b3c511538db604aad8b331a"
+  },
+  {
+    "path": "yolo/multitask_model.py",
+    "bytes": 2911,
+    "sha256": "c74852efd841d67a0b97c2a885c31de0140be82be943ed247e8b6d855aa31bcc"
+  },
+  {
+    "path": "yolo/multitask_model_rect.py",
+    "bytes": 3119,
+    "sha256": "f3803f7a0ef18f9bc77f90b9cdd0357b3940d16330f80aedfb072cd18ad023eb"
+  },
+  {
+    "path": "yolo/report_k230_vs_yolo.py",
+    "bytes": 9136,
+    "sha256": "f66c01cb5d743ea0fe43dd7b3071dba4a3a3992c41d76c8f10660c95288af4b2"
+  },
+  {
+    "path": "yolo/run_full_eval_serial.py",
+    "bytes": 10613,
+    "sha256": "213fb933e9a0a873b1ad56967106cf87dfb8478148d1cb4d887b9394036ab750"
+  },
+  {
+    "path": "yolo/select_eval_samples.py",
+    "bytes": 4392,
+    "sha256": "36ab3ff7bbdb7f11ea38caf90b6770cd4417073454ea06693d7f579fee941364"
+  },
+  {
+    "path": "yolo/train10_visualize/checkpoint_final.pt",
+    "bytes": 10630727,
+    "sha256": "e0c4b384eda7d89dbbf82a3225f8c22047a98bf57a07b7b219aea50affe234c4"
+  },
+  {
+    "path": "yolo/train10_visualize.py",
+    "bytes": 5534,
+    "sha256": "a4ea802f2f5a55dde9bff593340bde36ab61aea821d7ad4cf8c02b0df12590d7"
+  },
+  {
+    "path": "yolo/train_multitask.py",
+    "bytes": 5787,
+    "sha256": "48e9b9ea1a84e8815f38477b001b647ce48c3caba1359943e19778d7d0d1787a"
+  },
+  {
+    "path": "yolo/train_multitask_rect.py",
+    "bytes": 9962,
+    "sha256": "a8423a5fa16098d7d45fbb8121b512e444b70cf0df9b4a38b8b238c92d01d872"
+  },
+  {
+    "path": "yolo/train_yolo.py",
+    "bytes": 3356,
+    "sha256": "8027a57e65b5c6c1adc1e8a37bfe9d67e5589e27d4386795654341a7c5b326f2"
+  },
+  {
+    "path": "yolo/yolo11n-seg.pt",
+    "bytes": 6182636,
+    "sha256": "55ed65c56c91713d23e8402371c6c49a6fd84f257f7dce452e8d70e41dcbe152"
+  },
+  {
+    "path": "yolo/yolo11n.pt",
+    "bytes": 5613764,
+    "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1"
+  }
+]

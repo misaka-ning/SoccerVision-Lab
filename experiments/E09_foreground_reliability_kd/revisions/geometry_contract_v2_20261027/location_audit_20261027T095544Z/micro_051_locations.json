@@ -1,0 +1,63 @@
+{
+  "micro": 51,
+  "raw_batch_sha256": "28795d308b399063b0ce5872f23a9fd0e46845271cb1846d3613655286222d6a",
+  "normalized_batch_sha256": "60d102e5ed55b6d08bf5d0f8d862c8f0ffaeeda9f54769aa39f0dbf77c44e559",
+  "levels": [
+    {
+      "level": 3,
+      "invalid_positions": 0,
+      "invalid_supported_positions": 0,
+      "invalid_supported_Ma_mass": 0.0,
+      "recorded_counts_and_quality_mass_match": true
+    },
+    {
+      "level": 4,
+      "invalid_positions": 0,
+      "invalid_supported_positions": 0,
+      "invalid_supported_Ma_mass": 0.0,
+      "recorded_counts_and_quality_mass_match": true
+    },
+    {
+      "level": 5,
+      "invalid_positions": 1,
+      "invalid_supported_positions": 0,
+      "invalid_supported_Ma_mass": 0.0,
+      "recorded_counts_and_quality_mass_match": true
+    }
+  ],
+  "locations": [
+    {
+      "micro": 51,
+      "image_index": 3,
+      "batch_image_path": "integration_data/images/train/video_4bec9c343db72928_frame_00015449_right.png",
+      "level": 5,
+      "position": 113,
+      "grid_row": 5,
+      "grid_col": 13,
+      "stride": 32.0,
+      "anchor_pixels": [
+        432.0,
+        176.0
+      ],
+      "regression_branch": "one2many",
+      "classification": "dual raw-logit mean then sigmoid",
+      "raw_ltrb": [
+        0.421875,
+        0.5263671875,
+        -0.431640625,
+        3.69921875
+      ],
+      "unmodified_pixel_xyxy": [
+        418.5,
+        159.15625,
+        418.1875,
+        294.375
+      ],
+      "classification_response_a": 1.9983347954166675e-07,
+      "GT_support_M": 0.0,
+      "quality_q": 0.0,
+      "Ma": 0.0,
+      "supporting_augmented_GT": []
+    }
+  ]
+}

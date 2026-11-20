@@ -1,0 +1,96 @@
+{
+  "micro": 26,
+  "raw_batch_sha256": "7b9c82bd371297a45f5a508daabb7f1ba73094cc7f4cdbace3300a9a584903ec",
+  "normalized_batch_sha256": "7d54ca6d0ba7753d22bb908f072362c0207904bc5f9633e8eafe59f223eecefa",
+  "levels": [
+    {
+      "level": 3,
+      "invalid_positions": 0,
+      "invalid_supported_positions": 0,
+      "invalid_supported_Ma_mass": 0.0,
+      "recorded_counts_and_quality_mass_match": true
+    },
+    {
+      "level": 4,
+      "invalid_positions": 0,
+      "invalid_supported_positions": 0,
+      "invalid_supported_Ma_mass": 0.0,
+      "recorded_counts_and_quality_mass_match": true
+    },
+    {
+      "level": 5,
+      "invalid_positions": 2,
+      "invalid_supported_positions": 0,
+      "invalid_supported_Ma_mass": 0.0,
+      "recorded_counts_and_quality_mass_match": true
+    }
+  ],
+  "locations": [
+    {
+      "micro": 26,
+      "image_index": 0,
+      "batch_image_path": "integration_data/images/train/video_4bec9c343db72928_frame_00013446_right.png",
+      "level": 5,
+      "position": 35,
+      "grid_row": 1,
+      "grid_col": 15,
+      "stride": 32.0,
+      "anchor_pixels": [
+        496.0,
+        48.0
+      ],
+      "regression_branch": "one2many",
+      "classification": "dual raw-logit mean then sigmoid",
+      "raw_ltrb": [
+        -0.130859375,
+        0.236328125,
+        0.12890625,
+        3.3046875
+      ],
+      "unmodified_pixel_xyxy": [
+        500.1875,
+        40.4375,
+        500.125,
+        153.75
+      ],
+      "classification_response_a": 3.6468964026425965e-07,
+      "GT_support_M": 0.0,
+      "quality_q": 0.0,
+      "Ma": 0.0,
+      "supporting_augmented_GT": []
+    },
+    {
+      "micro": 26,
+      "image_index": 2,
+      "batch_image_path": "integration_data/images/train/video_4bec9c343db72928_frame_00020392_right.png",
+      "level": 5,
+      "position": 21,
+      "grid_row": 1,
+      "grid_col": 1,
+      "stride": 32.0,
+      "anchor_pixels": [
+        48.0,
+        48.0
+      ],
+      "regression_branch": "one2many",
+      "classification": "dual raw-logit mean then sigmoid",
+      "raw_ltrb": [
+        0.0615234375,
+        0.189453125,
+        -0.0654296875,
+        3.17578125
+      ],
+      "unmodified_pixel_xyxy": [
+        46.03125,
+        41.9375,
+        45.90625,
+        149.625
+      ],
+      "classification_response_a": 2.238028713463791e-07,
+      "GT_support_M": 0.0,
+      "quality_q": 0.0,
+      "Ma": 0.0,
+      "supporting_augmented_GT": []
+    }
+  ]
+}

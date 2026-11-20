@@ -1,0 +1,36 @@
+{
+  "total_images": 240,
+  "classes": {
+    "ball": 0,
+    "goalpost": 1,
+    "robot": 2
+  },
+  "splits": {
+    "train": {
+      "images": 215,
+      "labels": 215,
+      "empty_labels": 22,
+      "objects": 460,
+      "objects_per_class": {
+        "robot": 137,
+        "goalpost": 249,
+        "ball": 74
+      }
+    },
+    "valid": {
+      "images": 25,
+      "labels": 25,
+      "empty_labels": 4,
+      "objects": 65,
+      "objects_per_class": {
+        "goalpost": 35,
+        "robot": 22,
+        "ball": 8
+      }
+    }
+  },
+  "excluded_from_sample_count": {
+    "visualization_images": 240,
+    "line_mask_images": 240
+  }
+}

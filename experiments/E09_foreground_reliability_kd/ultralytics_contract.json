@@ -1,0 +1,19 @@
+{
+  "version": "8.4.173",
+  "modules": {
+    "ultralytics.nn.distill_model": "190311d996f9964a9f4302a41f43bd25f3b482516270e148df16f491b9d4fc9b",
+    "ultralytics.nn.tasks": "c2465c97a13a1e3bb0ebd5ec7c531aa912122d59281e61677af376411c7d448a",
+    "ultralytics.nn.modules.head": "807525cef6eda79ad39b7997d2baa4961370410bf57d955a14e4a02aa545337b",
+    "ultralytics.utils.loss": "8eb4e089b7c36cef13bb872f9aa37e346da5c022bcfd979e11e7a57a0666b106",
+    "ultralytics.utils.tal": "c69ec67990777a4d13df219ef9b254085b2df283fbe5fd283245b76d6b461b3c",
+    "ultralytics.utils.torch_utils": "148974b9e5e21d58c5385da148d95ab5d2569b5a8d3bef0f632f7c86c1c0d9ce",
+    "ultralytics.engine.trainer": "d56b0c47caf419e3be7dbf1d584cf3d315a59253fcfd465b0bb1c0df2f4106e7",
+    "ultralytics.engine.validator": "086a61141f91ea8e8750805627c9f636152159ae1ac88848d1583f858542a78a",
+    "ultralytics.engine.model": "844f7d6be1221ab617533a6685674a9f5221d58eec4ee559c1d849f2cf8718a5",
+    "ultralytics.models.yolo.detect.train": "a045142cebae53ff94af9144fa108cd413904c27f085d58dc4ade2e83343c93a"
+  },
+  "specifications": {
+    "docs/papers/foreground-reliability-kd/论文初稿.md": "4c814eb01d0c16dbdaabb894285718dc9ddb6eb6f09a39ee53e90e12baf0c4fb",
+    "docs/papers/foreground-reliability-kd/证据与实验缺口.md": "7815df1217d7f09cd385eb87d8f4415ae6452bf17fa17d9d50df98d5a3671551"
+  }
+}
